@@ -1,0 +1,4 @@
+2026-03-28 10:03:46,276 - TradingBot - INFO - Initializing Binance Client for Testnet.
+2026-03-28 10:04:00,612 - TradingBot - INFO - Initializing Binance Client for Testnet.
+2026-03-28 10:04:01,773 - TradingBot - INFO - Preparing LIMIT SELL order for 0.5 ETHUSDT at price 3500.0
+2026-03-28 10:04:03,548 - TradingBot - ERROR - Binance API Error: 401 - API-key format invalid.
